@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadi ka Nimantran</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fdf5f5;
+            color: #333;
+            text-align: center;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        h1 { font-family: 'Dancing Script', cursive; font-size: 4rem; margin: 0; }
+        .date { font-size: 1.5rem; margin-top: 10px; }
+
+        section { padding: 50px 20px; }
+
+        .btn {
+            background-color: #25D366; /* WhatsApp Green Color */
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .btn:hover { background-color: #128C7E; transform: scale(1.05); }
+        
+        .location-btn { background-color: #d63384; margin-bottom: 10px; }
+
+        .card {
+            background: white;
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>pooja & ???</h1>
+        <p class="date">Humari Shadi Mein Aapka Swagat Hai!</p>
+        <p style="font-size: 1.2rem;"> ??? april, 2026</p>
+    </header>
+
+    <section id="venue">
+        <div class="card">
+            <h2>Kahan aur Kab?</h2>
+            <p><strong>Date:</strong>  ??? april, 2026</p>
+            <p><strong>Venue:</strong> New Bus Stand, Simariya Garhi, Panna (M.P.)</p>
+            <a href="https://www.google.com/maps/place/Simariya+Garhi,+Madhya+Pradesh/@24.2701394,79.861165,13z/data=!3m1!4b1!4m6!3m5!1s0x398246120226d97b:0x2c2fd7ea010f3b56!8m2!3d24.2677804!4d79.9052768!16s%2Fg%2F12hmhw5zh?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn location-btn">📍 Google Maps Location</a>
+        </div>
+    </section>
+
+    <section id="rsvp" style="background-color: #fff0f5;">
+        <h2>Kya Aap Aa Rahe Hain?</h2>
+        <p>Niche diye gaye button par click karke humein WhatsApp par batayein.</p>
+        
+        <a href="https://wa.me/9111826974?text=Namaste!%20Main%20pooja%20aur%20???%20ki%20shadi%20mein%20zaroor%20aaunga." 
+           target="_blank" class="btn">
+           📱 WhatsApp par RSVP Karein
+        </a>
+    </section>
+
+    <footer>
+        <p>Made with ❤️ | © 2026 Wedding Invite</p>
+    </footer>
+
+</body>
+</html>
